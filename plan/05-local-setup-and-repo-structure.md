@@ -3,18 +3,18 @@
 **Goal:** Prepare your local environment and repository so the exact same code runs in containers on your laptop and in Google Cloud.
 
 **Done When:**
-- [ ] Frontend and a dummy backend run locally in Docker
-- [ ] Code is pushed to GitHub
+- [x] Frontend and a dummy backend run locally in Docker
+- [x] Code is pushed to GitHub
 - [ ] GCP account, CLI, project, and day-1 billing alert are configured
 
 ---
 
 ## 1. Local Environment Checklist
 
-- [ ] **Docker:** Install Docker, understand images, containers, `Dockerfile`s, ports, and volumes.
-- [ ] **Warm-up:** Containerize a minimal "hello world" API first to verify Docker works cleanly.
-- [ ] **Multi-container runner:** Set up Docker Compose so frontend, API, and worker start together with one command.
-- [ ] **Git & GitHub:** Create repo, practice `commit`, `branch`, `pull request`, and `merge`.
+- [x] **Docker:** Install Docker, understand images, containers, `Dockerfile`s, ports, and volumes.
+- [x] **Warm-up:** Containerize a minimal "hello world" API first to verify Docker works cleanly.
+- [x] **Multi-container runner:** Set up Docker Compose so frontend, API, and worker start together with one command.
+- [x] **Git & GitHub:** Create repo, practice `commit`, `branch`, `pull request`, and `merge`.
 - [ ] **GCP Account:** Activate free credits, create dedicated project, install `gcloud` CLI, and set a **billing alert on day one**.
 
 ---
@@ -30,4 +30,4 @@ seo-audit-bot/
 └── README.md
 ```
 
-- [ ] Push Phase 03 UI code + dummy backend to GitHub.
+- [x] Push Phase 03 UI code + dummy backend to GitHub.
